@@ -118,6 +118,9 @@
       "connections to outlook calendar and outlook email are temporarily unavailable users attempting to connect their outlook accounts may be unable to complete the setup",
       "the issue affecting new outlook calendar and email connections has been resolved users can now connect their outlook accounts successfully thank you for your patience"
     ],
+    "1146288": [
+      "ai features running slower than usual from about 10 50 utc today some ai features have been slower than normal you may see conversation ai replies arriving late managed agents tasks taking longer to start or finish voice ai calls taking a few extra seconds to be picked up and some calls may be missed"
+    ],
     "901732": [
       "we have resolved the issue",
       "we are currently investigating an issue where some users are unable to load the conversations tab within the crm multiple reports have been received and our engineering team has been notified and is actively investigating the root cause we will provide updates as soon as more information becomes available",
@@ -1164,7 +1167,9 @@
     "g:https://status.gohighlevel.com/incident/1135386#ddacc71023d5699100dbd2c9787aac17592d379682d87032455a41cc68d177ea",
     "c:c403efa7e3cb0875045e2011072107b2",
     "g:https://status.gohighlevel.com/incident/1135386#ddb134d62130131613e4e4ee9cc1b10b1053e9f8c661d188c6ef38e98100e5e1",
-    "c:adcbdbc59dc32276bee16d7b3c4bd945"
+    "c:adcbdbc59dc32276bee16d7b3c4bd945",
+    "g:https://status.gohighlevel.com/incident/1146288#f981019b24f5dd5813a6860fa8afd923171bd4306234ece7c47f5cb1252be5ba",
+    "c:4081751a9c1baeb157b000ae770b79cc"
   ],
   "version": 1
 }
