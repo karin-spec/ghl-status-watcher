@@ -122,6 +122,22 @@
       "ai features running slower than usual from about 10 50 utc today some ai features have been slower than normal you may see conversation ai replies arriving late managed agents tasks taking longer to start or finish voice ai calls taking a few extra seconds to be picked up and some calls may be missed",
       "issue is resolved now and services are working fine"
     ],
+    "1148308": [
+      "who s impacted highlevel account users agency sub account users opening shared files that are restricted to signed in users even when they re already logged in they get you need to sign in to view this file and can t open the file",
+      "the issue is resolved and services are working fine"
+    ],
+    "1148336": [
+      "we re currently experiencing delays in contact and task updates our team is actively investigating the issue and working to restore normal update speeds as quickly as possible we apologize for the inconvenience and appreciate your patience while we work to resolve this",
+      "the task sync issue is resolved now the updates would be reflecting in the system none of the data has been lost",
+      "the issue is resolved now"
+    ],
+    "1148355": [
+      "we re currently experiencing an issue where images are not displaying for end users our team is investigating the cause and working to restore image visibility as quickly as possible",
+      "the issue is resolved now and services are working fine"
+    ],
+    "1148460": [
+      "we re aware that some bulk email actions are taking longer than usual to send emails sent through bulk actions may arrive later than expected what this means for you emails from affected bulk actions are queued and will go out automatically as the delay clears you don t need to do anything please don t cancel or re send bulk email actions that are still in progress doing so could send duplicate emails to your contacts the progress shown for a bulk action may move slowly or look paused for a while it will update as the emails go out our engineering team is working on this now we ll post an update when delivery is back to normal"
+    ],
     "901732": [
       "we have resolved the issue",
       "we are currently investigating an issue where some users are unable to load the conversations tab within the crm multiple reports have been received and our engineering team has been notified and is actively investigating the root cause we will provide updates as soon as more information becomes available",
@@ -1172,7 +1188,23 @@
     "g:https://status.gohighlevel.com/incident/1146288#f981019b24f5dd5813a6860fa8afd923171bd4306234ece7c47f5cb1252be5ba",
     "c:4081751a9c1baeb157b000ae770b79cc",
     "g:https://status.gohighlevel.com/incident/1146288#ba2edd9825fd505c495a8527dcbb24193890f3bf6db8df333a808dee292eba49",
-    "c:8e79bca37640100fd82e71bb6aab26e3"
+    "c:8e79bca37640100fd82e71bb6aab26e3",
+    "g:https://status.gohighlevel.com/incident/1148460#3ce623933036218d7b502a3d9c69d93ccb0ce8bb4b6e3fee7d76e98536528344",
+    "c:15350fb49161dc875ff49109e7bd5983",
+    "g:https://status.gohighlevel.com/incident/1148336#b4151a3c97cbb008fd00abcded67a243c84f3e18747d6069a9f4fdc9e45e3cc2",
+    "c:8b872bc029e12b99341cd2f717f0da46",
+    "g:https://status.gohighlevel.com/incident/1148308#55005b4d5e6f4fdd5e03cfda67f607650cd2fe3ad18a975511187b01c1374d8a",
+    "c:322fb9c626781d050dce0ea250b5c035",
+    "g:https://status.gohighlevel.com/incident/1148308#9b4ea17bb18693bc363ddffc85c8dc298912d44537153a3deb53b60fa10c4dce",
+    "c:08bf5b3b358c6d6b5aeb1a3158f93329",
+    "g:https://status.gohighlevel.com/incident/1148355#3edbdd028233f3957a7b0dec5f5edb72e8f6b6f6f1b301d09d25f24209cb9b08",
+    "c:a4c301cd0d0569dccaac2c093733348f",
+    "g:https://status.gohighlevel.com/incident/1148336#d509e78495999c251dbfe7cedd864e29243fb109537e1f05fed358ab21d868fb",
+    "c:b10ea36b1f41c6028f23dc078c899fc9",
+    "g:https://status.gohighlevel.com/incident/1148355#575686e665244dab6e84ebdc87814b4ec07c3dde5041c885bc31cd1bf3403856",
+    "c:43fea65548a3f916689b27ddc30bd021",
+    "g:https://status.gohighlevel.com/incident/1148336#f26232472ef1260a2c9bdb5e61fdd50766909c0cfcf8713bb1513fbe143e24e2",
+    "c:46e48303b0418dbccb60e84af6195fde"
   ],
   "version": 1
 }
