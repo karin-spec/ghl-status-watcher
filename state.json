@@ -139,6 +139,9 @@
       "we re aware that some bulk email actions are taking longer than usual to send emails sent through bulk actions may arrive later than expected what this means for you emails from affected bulk actions are queued and will go out automatically as the delay clears you don t need to do anything please don t cancel or re send bulk email actions that are still in progress doing so could send duplicate emails to your contacts the progress shown for a bulk action may move slowly or look paused for a while it will update as the emails go out our engineering team is working on this now we ll post an update when delivery is back to normal",
       "the issue has been resolved and all services are operating normally our team has implemented the necessary fixes and continues to monitor the systems to ensure stability"
     ],
+    "1151000": [
+      "we are experiencing an issue with contact syncing contacts that are created or updated via bulk actions workflows may take longer than usual to appear or update in smartlists no data is lost updates are queued and will be applied once processing catches up we are working on it and will share an update as soon as the backlog clears"
+    ],
     "901732": [
       "we have resolved the issue",
       "we are currently investigating an issue where some users are unable to load the conversations tab within the crm multiple reports have been received and our engineering team has been notified and is actively investigating the root cause we will provide updates as soon as more information becomes available",
@@ -1207,7 +1210,9 @@
     "g:https://status.gohighlevel.com/incident/1148336#f26232472ef1260a2c9bdb5e61fdd50766909c0cfcf8713bb1513fbe143e24e2",
     "c:46e48303b0418dbccb60e84af6195fde",
     "g:https://status.gohighlevel.com/incident/1148460#faeb2920c87f74b4e51c9b7779af5e5e32419788727ed3a6f0686f3b0189ba0e",
-    "c:2eb3465f9d2c1a6337cd98ca7e2e6ce6"
+    "c:2eb3465f9d2c1a6337cd98ca7e2e6ce6",
+    "g:https://status.gohighlevel.com/incident/1151000#850b313cb6d539e350e5694dd135488033c5d201fc4fd7be2f684931fd894585",
+    "c:54cd195c22944f4c7f6b809fb3ec4dff"
   ],
   "version": 1
 }
