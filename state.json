@@ -142,6 +142,10 @@
     "1151000": [
       "we are experiencing an issue with contact syncing contacts that are created or updated via bulk actions workflows may take longer than usual to appear or update in smartlists no data is lost updates are queued and will be applied once processing catches up we are working on it and will share an update as soon as the backlog clears"
     ],
+    "1151052": [
+      "the issue is resolved now ai studio is working fine now",
+      "issue resolved ai studio is working now"
+    ],
     "901732": [
       "we have resolved the issue",
       "we are currently investigating an issue where some users are unable to load the conversations tab within the crm multiple reports have been received and our engineering team has been notified and is actively investigating the root cause we will provide updates as soon as more information becomes available",
@@ -1212,7 +1216,11 @@
     "g:https://status.gohighlevel.com/incident/1148460#faeb2920c87f74b4e51c9b7779af5e5e32419788727ed3a6f0686f3b0189ba0e",
     "c:2eb3465f9d2c1a6337cd98ca7e2e6ce6",
     "g:https://status.gohighlevel.com/incident/1151000#850b313cb6d539e350e5694dd135488033c5d201fc4fd7be2f684931fd894585",
-    "c:54cd195c22944f4c7f6b809fb3ec4dff"
+    "c:54cd195c22944f4c7f6b809fb3ec4dff",
+    "g:https://status.gohighlevel.com/incident/1151052#b11d57d7ab93a82fc8a78e205d6a13c6f0a5f2f6fdd3ad773537f906de3060c7",
+    "c:45b14dda65d09ee6fc14a9a4c26a1503",
+    "g:https://status.gohighlevel.com/incident/1151052#5df916ddb562aa2d085474c12ed20a5a8ff5764a6c34163a9ae8df1fdc5c32cc",
+    "c:c2bc2eff0f1e79e98c829a5222fc3d16"
   ],
   "version": 1
 }
