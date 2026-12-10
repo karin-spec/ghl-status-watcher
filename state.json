@@ -148,7 +148,8 @@
       "issue resolved ai studio is working now"
     ],
     "1151760": [
-      "we are aware of an issue where qr code scanning is failing and returning an error our team is actively investigating the issue and working to identify the cause we will provide further updates as more information becomes available"
+      "we are aware of an issue where qr code scanning is failing and returning an error our team is actively investigating the issue and working to identify the cause we will provide further updates as more information becomes available",
+      "the issue with qr code scanning has been resolved users should now be able to scan qr codes successfully"
     ],
     "901732": [
       "we have resolved the issue",
@@ -1228,7 +1229,9 @@
     "g:https://status.gohighlevel.com/incident/1151000#fce7bfceae73b498d77800f6cd1d556311d8aaff4545f22a55c2bd7801edf154",
     "c:800784555b5ac2b039b01cf2e80a80c1",
     "g:https://status.gohighlevel.com/incident/1151760#7611c7461e6b72ca37e4e61788fbb6c25827db41c63f51f0e0e84d6a8de25791",
-    "c:0e9ed33389f5086c12f6621d9d8dec38"
+    "c:0e9ed33389f5086c12f6621d9d8dec38",
+    "g:https://status.gohighlevel.com/incident/1151760#d620d18fdac5f6bc6856d43046e4c31d95470b94516b7c1dd0abc3a3f5b77e8c",
+    "c:956011768d60ef896826d73bc642444e"
   ],
   "version": 1
 }
