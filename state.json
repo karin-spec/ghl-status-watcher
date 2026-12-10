@@ -147,6 +147,9 @@
       "the issue is resolved now ai studio is working fine now",
       "issue resolved ai studio is working now"
     ],
+    "1151760": [
+      "we are aware of an issue where qr code scanning is failing and returning an error our team is actively investigating the issue and working to identify the cause we will provide further updates as more information becomes available"
+    ],
     "901732": [
       "we have resolved the issue",
       "we are currently investigating an issue where some users are unable to load the conversations tab within the crm multiple reports have been received and our engineering team has been notified and is actively investigating the root cause we will provide updates as soon as more information becomes available",
@@ -1223,7 +1226,9 @@
     "g:https://status.gohighlevel.com/incident/1151052#5df916ddb562aa2d085474c12ed20a5a8ff5764a6c34163a9ae8df1fdc5c32cc",
     "c:c2bc2eff0f1e79e98c829a5222fc3d16",
     "g:https://status.gohighlevel.com/incident/1151000#fce7bfceae73b498d77800f6cd1d556311d8aaff4545f22a55c2bd7801edf154",
-    "c:800784555b5ac2b039b01cf2e80a80c1"
+    "c:800784555b5ac2b039b01cf2e80a80c1",
+    "g:https://status.gohighlevel.com/incident/1151760#7611c7461e6b72ca37e4e61788fbb6c25827db41c63f51f0e0e84d6a8de25791",
+    "c:0e9ed33389f5086c12f6621d9d8dec38"
   ],
   "version": 1
 }
