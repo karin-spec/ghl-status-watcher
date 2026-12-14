@@ -165,6 +165,9 @@
       "gokollab is currently experiencing a downtime and is unavailable our team is investigating the issue and working to restore the service we will share further updates as more information becomes available",
       "the issue has been resolved and the service is now operating normally our team has verified the recovery and continues to monitor the system to ensure stability"
     ],
+    "1156006": [
+      "we are investigating delays in processing contact updates new or edited contacts tag updates and bulk actions may take longer than usual to reflect in contact search and smart lists related workflow actions may also be delayed all contact data remains safely stored in our database our engineering team is working to restore normal processing times"
+    ],
     "901732": [
       "we have resolved the issue",
       "we are currently investigating an issue where some users are unable to load the conversations tab within the crm multiple reports have been received and our engineering team has been notified and is actively investigating the root cause we will provide updates as soon as more information becomes available",
@@ -1261,7 +1264,9 @@
     "g:https://status.gohighlevel.com/incident/1155018#774733bca6fb19675c1dfdff1c82c5b8efbb08edab5049f29fd84e30cf1be534",
     "c:390bc8d8b22c3e44a100d0cde60133a6",
     "g:https://status.gohighlevel.com/incident/1155018#b859bacc9780399aa7b2795d35088e51c1d041b7abf3592b94bf7e0443d348cf",
-    "c:046a60585c1a56136dfb94176e1c058c"
+    "c:046a60585c1a56136dfb94176e1c058c",
+    "g:https://status.gohighlevel.com/incident/1156006#d8b004a9d34181f1b986b62385d9b0c212be925cea9a8ac7c50f67719743c1e5",
+    "c:9ad5e8c5d9b20ed88c1de1dcf01f07a1"
   ],
   "version": 1
 }
