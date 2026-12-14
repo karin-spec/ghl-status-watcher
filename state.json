@@ -156,6 +156,9 @@
       "we have identified the issue affecting calls and messaging and have restored the required geo permissions the team is working on aligning the production settings to ensure services return to normal we are continuing to monitor the situation",
       "the issue has been resolved and the affected services are now operating normally our team has verified that functionality has been restored we will continue to monitor the services to ensure stability"
     ],
+    "1155018": [
+      "we are aware that the gohighlevel website is currently down our team is investigating the issue and working to restore services as soon as possible we will share further updates as more information becomes available"
+    ],
     "901732": [
       "we have resolved the issue",
       "we are currently investigating an issue where some users are unable to load the conversations tab within the crm multiple reports have been received and our engineering team has been notified and is actively investigating the root cause we will provide updates as soon as more information becomes available",
@@ -1242,7 +1245,9 @@
     "g:https://status.gohighlevel.com/incident/1154760#493af6af70c4f40218d1d310dd651d6da753318142983257ba605c2ccaefb122",
     "c:8e3fea6765070268d303b787e195c776",
     "g:https://status.gohighlevel.com/incident/1154760#da5fffc53eabdb73434ad3c408066252647c41fbf284f2935b62f18ba877ba01",
-    "c:9ccaf295d53ae61b1ac3035f37b6c108"
+    "c:9ccaf295d53ae61b1ac3035f37b6c108",
+    "g:https://status.gohighlevel.com/incident/1155018#ccd382f26e929746a1a24245a3adab954adb77fc1392c8eee6cfe91bd386ee45",
+    "c:017711c5762da9a9e0f015ee440e6255"
   ],
   "version": 1
 }
