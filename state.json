@@ -158,7 +158,8 @@
     ],
     "1155018": [
       "we are aware that the gohighlevel website is currently down our team is investigating the issue and working to restore services as soon as possible we will share further updates as more information becomes available",
-      "we have identified the issue affecting access to the gohighlevel website our team is actively working with cloudflare to resolve it and restore access as quickly as possible we will continue to share updates as we make progress"
+      "we have identified the issue affecting access to the gohighlevel website our team is actively working with cloudflare to resolve it and restore access as quickly as possible we will continue to share updates as we make progress",
+      "resolved an issue on cloudflare s side temporarily disrupted access to funnels and websites we worked with their team to restore access and confirmed that the affected sites are loading normally we re continuing to monitor availability thank you for your patience"
     ],
     "1155061": [
       "gokollab is currently experiencing a downtime and is unavailable our team is investigating the issue and working to restore the service we will share further updates as more information becomes available",
@@ -1258,7 +1259,9 @@
     "g:https://status.gohighlevel.com/incident/1155061#331f8e22ebd560f82d2795b023f89fed3e4b748126c2206efa73c09a4ed5f870",
     "c:8ee577e366a4204a8befad5056a2d9b8",
     "g:https://status.gohighlevel.com/incident/1155018#774733bca6fb19675c1dfdff1c82c5b8efbb08edab5049f29fd84e30cf1be534",
-    "c:390bc8d8b22c3e44a100d0cde60133a6"
+    "c:390bc8d8b22c3e44a100d0cde60133a6",
+    "g:https://status.gohighlevel.com/incident/1155018#b859bacc9780399aa7b2795d35088e51c1d041b7abf3592b94bf7e0443d348cf",
+    "c:046a60585c1a56136dfb94176e1c058c"
   ],
   "version": 1
 }
