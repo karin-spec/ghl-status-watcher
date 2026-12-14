@@ -166,7 +166,9 @@
       "the issue has been resolved and the service is now operating normally our team has verified the recovery and continues to monitor the system to ensure stability"
     ],
     "1156006": [
-      "we are investigating delays in processing contact updates new or edited contacts tag updates and bulk actions may take longer than usual to reflect in contact search and smart lists related workflow actions may also be delayed all contact data remains safely stored in our database our engineering team is working to restore normal processing times"
+      "we are investigating delays in processing contact updates new or edited contacts tag updates and bulk actions may take longer than usual to reflect in contact search and smart lists related workflow actions may also be delayed all contact data remains safely stored in our database our engineering team is working to restore normal processing times",
+      "we have identified the issue and implemented a fix our team is currently monitoring the system to ensure normal processing is restored we will share further updates as we make progress",
+      "resolved delays in updating contact data the issue causing delays in contact updates has been resolved contact processing and related workflow actions are operating normally we will continue to monitor the system to ensure stability"
     ],
     "901732": [
       "we have resolved the issue",
@@ -1266,7 +1268,11 @@
     "g:https://status.gohighlevel.com/incident/1155018#b859bacc9780399aa7b2795d35088e51c1d041b7abf3592b94bf7e0443d348cf",
     "c:046a60585c1a56136dfb94176e1c058c",
     "g:https://status.gohighlevel.com/incident/1156006#d8b004a9d34181f1b986b62385d9b0c212be925cea9a8ac7c50f67719743c1e5",
-    "c:9ad5e8c5d9b20ed88c1de1dcf01f07a1"
+    "c:9ad5e8c5d9b20ed88c1de1dcf01f07a1",
+    "g:https://status.gohighlevel.com/incident/1156006#a544f0ffbd5cfe6b4be0df663bfc12ea49fa962c8773c85061a450acb5682ac7",
+    "c:2b9937bff6042b370b88ba3f7d9d8f6b",
+    "g:https://status.gohighlevel.com/incident/1156006#c1d2cdc66dec76facb2a1be9828d947751b4ef63aefe8b12772ba86e97a6b641",
+    "c:770a7a97f313c210532cc8dc35579d7f"
   ],
   "version": 1
 }
