@@ -159,6 +159,10 @@
     "1155018": [
       "we are aware that the gohighlevel website is currently down our team is investigating the issue and working to restore services as soon as possible we will share further updates as more information becomes available"
     ],
+    "1155061": [
+      "gokollab is currently experiencing a downtime and is unavailable our team is investigating the issue and working to restore the service we will share further updates as more information becomes available",
+      "the issue has been resolved and the service is now operating normally our team has verified the recovery and continues to monitor the system to ensure stability"
+    ],
     "901732": [
       "we have resolved the issue",
       "we are currently investigating an issue where some users are unable to load the conversations tab within the crm multiple reports have been received and our engineering team has been notified and is actively investigating the root cause we will provide updates as soon as more information becomes available",
@@ -1247,7 +1251,11 @@
     "g:https://status.gohighlevel.com/incident/1154760#da5fffc53eabdb73434ad3c408066252647c41fbf284f2935b62f18ba877ba01",
     "c:9ccaf295d53ae61b1ac3035f37b6c108",
     "g:https://status.gohighlevel.com/incident/1155018#ccd382f26e929746a1a24245a3adab954adb77fc1392c8eee6cfe91bd386ee45",
-    "c:017711c5762da9a9e0f015ee440e6255"
+    "c:017711c5762da9a9e0f015ee440e6255",
+    "g:https://status.gohighlevel.com/incident/1155061#0cc0838002b2d421d50a9b8981525339580a7f4eabc38a4fe732dc330fdb8024",
+    "c:6fc6239fd4225e957d58cadfbafcc87b",
+    "g:https://status.gohighlevel.com/incident/1155061#331f8e22ebd560f82d2795b023f89fed3e4b748126c2206efa73c09a4ed5f870",
+    "c:8ee577e366a4204a8befad5056a2d9b8"
   ],
   "version": 1
 }
