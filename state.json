@@ -153,7 +153,8 @@
     ],
     "1154760": [
       "the issue with sending sms from the us to us recipients has been reported and is currently being investigated users are receiving error 21408 your account is not allowed to send sms to this country or region",
-      "we have identified the issue affecting calls and messaging and have restored the required geo permissions the team is working on aligning the production settings to ensure services return to normal we are continuing to monitor the situation"
+      "we have identified the issue affecting calls and messaging and have restored the required geo permissions the team is working on aligning the production settings to ensure services return to normal we are continuing to monitor the situation",
+      "the issue has been resolved and the affected services are now operating normally our team has verified that functionality has been restored we will continue to monitor the services to ensure stability"
     ],
     "901732": [
       "we have resolved the issue",
@@ -1239,7 +1240,9 @@
     "g:https://status.gohighlevel.com/incident/1154760#8c60aa4d93a4f122d68ec60d461287549e39dfabf23d8ad13ff3c7e2bfa23966",
     "c:da8abeaff369e0343848e3397801fa94",
     "g:https://status.gohighlevel.com/incident/1154760#493af6af70c4f40218d1d310dd651d6da753318142983257ba605c2ccaefb122",
-    "c:8e3fea6765070268d303b787e195c776"
+    "c:8e3fea6765070268d303b787e195c776",
+    "g:https://status.gohighlevel.com/incident/1154760#da5fffc53eabdb73434ad3c408066252647c41fbf284f2935b62f18ba877ba01",
+    "c:9ccaf295d53ae61b1ac3035f37b6c108"
   ],
   "version": 1
 }
