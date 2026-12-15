@@ -170,6 +170,10 @@
       "we have identified the issue and implemented a fix our team is currently monitoring the system to ensure normal processing is restored we will share further updates as we make progress",
       "resolved delays in updating contact data the issue causing delays in contact updates has been resolved contact processing and related workflow actions are operating normally we will continue to monitor the system to ensure stability"
     ],
+    "1156557": [
+      "we are aware of an issue affecting ai studio membership login and image uploads were previously unavailable in production but this issue has now been resolved proposal pdf downloads are still failing our team is investigating the issue and working towards a resolution we will share further updates as more information becomes available",
+      "resolved all reported issues affecting ai studio have now been resolved membership login image uploads and proposal pdf downloads are working as expected our team has confirmed that all services are back to normal"
+    ],
     "901732": [
       "we have resolved the issue",
       "we are currently investigating an issue where some users are unable to load the conversations tab within the crm multiple reports have been received and our engineering team has been notified and is actively investigating the root cause we will provide updates as soon as more information becomes available",
@@ -1272,7 +1276,11 @@
     "g:https://status.gohighlevel.com/incident/1156006#a544f0ffbd5cfe6b4be0df663bfc12ea49fa962c8773c85061a450acb5682ac7",
     "c:2b9937bff6042b370b88ba3f7d9d8f6b",
     "g:https://status.gohighlevel.com/incident/1156006#c1d2cdc66dec76facb2a1be9828d947751b4ef63aefe8b12772ba86e97a6b641",
-    "c:770a7a97f313c210532cc8dc35579d7f"
+    "c:770a7a97f313c210532cc8dc35579d7f",
+    "g:https://status.gohighlevel.com/incident/1156557#ed3df0ffdca915b6f16221029175d29314e647da6f238d39b4457a9c09849765",
+    "c:68c4036b70d8f0efaa35a4c1204158bb",
+    "g:https://status.gohighlevel.com/incident/1156557#0a3b79b598c0490de9553401da5bd0695cc207396f69ffdabc1d175ad815c52d",
+    "c:72332653291f310f5e5f829c30ad4603"
   ],
   "version": 1
 }
