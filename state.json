@@ -174,6 +174,10 @@
       "we are aware of an issue affecting ai studio membership login and image uploads were previously unavailable in production but this issue has now been resolved proposal pdf downloads are still failing our team is investigating the issue and working towards a resolution we will share further updates as more information becomes available",
       "resolved all reported issues affecting ai studio have now been resolved membership login image uploads and proposal pdf downloads are working as expected our team has confirmed that all services are back to normal"
     ],
+    "1159552": [
+      "resolved during the rollout of infrastructure enhancements the change impacted certain workflows and might have resulted in few failures we rolled back the changes resolving the disruption and all affected workflows are now operating normally we are continuing to monitor the system to ensure stability",
+      "investigating we are investigating disruptions affecting certain workflows during the rollout of infrastructure enhancements our team is working to identify the cause and mitigate the impact"
+    ],
     "901732": [
       "we have resolved the issue",
       "we are currently investigating an issue where some users are unable to load the conversations tab within the crm multiple reports have been received and our engineering team has been notified and is actively investigating the root cause we will provide updates as soon as more information becomes available",
@@ -1280,7 +1284,11 @@
     "g:https://status.gohighlevel.com/incident/1156557#ed3df0ffdca915b6f16221029175d29314e647da6f238d39b4457a9c09849765",
     "c:68c4036b70d8f0efaa35a4c1204158bb",
     "g:https://status.gohighlevel.com/incident/1156557#0a3b79b598c0490de9553401da5bd0695cc207396f69ffdabc1d175ad815c52d",
-    "c:72332653291f310f5e5f829c30ad4603"
+    "c:72332653291f310f5e5f829c30ad4603",
+    "g:https://status.gohighlevel.com/incident/1159552#0796860261723d20290d24f6ee8dcea316b153f657fb764c34cbc4cb244380a6",
+    "c:d4dda48ebf256cf718c471ba884ef0ad",
+    "g:https://status.gohighlevel.com/incident/1159552#a3a525a6defc6ff6ff3979a759035957cfcbd75f286869d08f01e57b776b1570",
+    "c:6a46afe8dff4f60f27b5457aebcd52d4"
   ],
   "version": 1
 }
