@@ -182,6 +182,10 @@
       "investigating a few customers are experiencing delays in workflow action execution which may result in slower responses our team is actively working to resolve the delays",
       "workflow actions are now processing normally thank you for your patience"
     ],
+    "1162560": [
+      "investigating custom object creation is temporarily unavailable the team is actively working to restore this functionality",
+      "custom object creation has been restored and is now available users can resume creating custom objects"
+    ],
     "901732": [
       "we have resolved the issue",
       "we are currently investigating an issue where some users are unable to load the conversations tab within the crm multiple reports have been received and our engineering team has been notified and is actively investigating the root cause we will provide updates as soon as more information becomes available",
@@ -1296,7 +1300,11 @@
     "g:https://status.gohighlevel.com/incident/1162032#04ce7c36e3bef09f034388a1496de3dd9da971741f3afc8466df10c6317730cd",
     "c:25d3675e0d2a3ae96a577e67a15db677",
     "g:https://status.gohighlevel.com/incident/1162032#45d021c115d4aaa0fb0fdfee03be576473e61d5d6a720c13914e4bdb8a548b29",
-    "c:3e09a20d344931d3080ab7b319584252"
+    "c:3e09a20d344931d3080ab7b319584252",
+    "g:https://status.gohighlevel.com/incident/1162560#56a80d9ff210d1b2c160359690eb6e5e97d484bcb8727984c01f6477b0be7727",
+    "c:4e30a0b5146e4df32e216adefe782297",
+    "g:https://status.gohighlevel.com/incident/1162560#242e43438ecd889f6607577de3ddb41738469a23d6aad01ea8cb05e1bf8e6df2",
+    "c:708e56fa0e914553e90411d0bdced77f"
   ],
   "version": 1
 }
