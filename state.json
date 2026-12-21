@@ -179,7 +179,8 @@
       "investigating we are investigating disruptions affecting certain workflows during the rollout of infrastructure enhancements our team is working to identify the cause and mitigate the impact"
     ],
     "1162032": [
-      "investigating a few customers are experiencing delays in workflow action execution which may result in slower responses our team is actively working to resolve the delays"
+      "investigating a few customers are experiencing delays in workflow action execution which may result in slower responses our team is actively working to resolve the delays",
+      "workflow actions are now processing normally thank you for your patience"
     ],
     "901732": [
       "we have resolved the issue",
@@ -1293,7 +1294,9 @@
     "g:https://status.gohighlevel.com/incident/1159552#a3a525a6defc6ff6ff3979a759035957cfcbd75f286869d08f01e57b776b1570",
     "c:6a46afe8dff4f60f27b5457aebcd52d4",
     "g:https://status.gohighlevel.com/incident/1162032#04ce7c36e3bef09f034388a1496de3dd9da971741f3afc8466df10c6317730cd",
-    "c:25d3675e0d2a3ae96a577e67a15db677"
+    "c:25d3675e0d2a3ae96a577e67a15db677",
+    "g:https://status.gohighlevel.com/incident/1162032#45d021c115d4aaa0fb0fdfee03be576473e61d5d6a720c13914e4bdb8a548b29",
+    "c:3e09a20d344931d3080ab7b319584252"
   ],
   "version": 1
 }
