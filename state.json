@@ -642,7 +642,7 @@
       "we are currently investigating an issue impacting the ghl mcp service customers may experience failures when attempting to perform operations through the highlevel mcp api the service is experiencing intermittent availability due to an ongoing issue our engineering team is actively investigating the root cause and working to restore full service as quickly as possible"
     ]
   },
-  "consecutive_failures": 0,
+  "consecutive_failures": 1,
   "failure_alerted": false,
   "initialized": true,
   "last_success": "2026-12-23",
