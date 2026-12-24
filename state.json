@@ -186,6 +186,25 @@
       "investigating custom object creation is temporarily unavailable the team is actively working to restore this functionality",
       "custom object creation has been restored and is now available users can resume creating custom objects"
     ],
+    "1165641": [
+      "the issue is resolved and all services are operating normally thanks for your patience",
+      "investigating we are aware of an issue affecting ai studio some users were unable to use the product during this time our team investigated and restored service ai studio is working normally again"
+    ],
+    "1165645": [
+      "the issue is resolved and all services are operating normally thanks for your patience",
+      "we are aware of an issue where ai studio chat was failing for users with requests returning an error our team identified the cause and restored service ai studio chat is working normally again"
+    ],
+    "1165649": [
+      "the issue is resolved and all services are operating normally thanks for your patience",
+      "we are aware of an issue affecting ai studio some users were unable to publish project updates and uploads were failing in production our team has resolved the issue publishing and uploads are working normally again"
+    ],
+    "1165651": [
+      "we are aware of an issue affecting ai studio chat users may have been unable to answer questions or approve actions in chat and connecting integrations such as crm tracking calendars and payments may have failed our team has restored core functionality ai studio is working normally again",
+      "the issue is resolved and all services are operating normally thanks for your patience"
+    ],
+    "1165653": [
+      "we are aware of an issue affecting that customers are unable to upload media or publish new versions of their sites existing published sites remained available"
+    ],
     "901732": [
       "we have resolved the issue",
       "we are currently investigating an issue where some users are unable to load the conversations tab within the crm multiple reports have been received and our engineering team has been notified and is actively investigating the root cause we will provide updates as soon as more information becomes available",
@@ -1304,7 +1323,25 @@
     "g:https://status.gohighlevel.com/incident/1162560#56a80d9ff210d1b2c160359690eb6e5e97d484bcb8727984c01f6477b0be7727",
     "c:4e30a0b5146e4df32e216adefe782297",
     "g:https://status.gohighlevel.com/incident/1162560#242e43438ecd889f6607577de3ddb41738469a23d6aad01ea8cb05e1bf8e6df2",
-    "c:708e56fa0e914553e90411d0bdced77f"
+    "c:708e56fa0e914553e90411d0bdced77f",
+    "g:https://status.gohighlevel.com/incident/1165649#4b0d3051b72260ff525bb2088b561be9940439933351ce41a1626edaaeab6dc7",
+    "c:e23f2715daf02be94168b53903841581",
+    "g:https://status.gohighlevel.com/incident/1165649#577f864293c393d31ea4b7f1087818e130c25749973dff1d21e7fd6d090121e3",
+    "c:115e98bf159a8e85e20e6413bbb68a23",
+    "g:https://status.gohighlevel.com/incident/1165645#418f6a9b31b1f369110450dfc47c8e8a5cd62a49940a204c9d97a79fcb748e7a",
+    "c:f6fc846b64dfdd238a575c5bf2ba2e75",
+    "g:https://status.gohighlevel.com/incident/1165645#760ad0d2be6efeb79b9e1636dcc29ecdc838f658ebf2368c389c94ea98df9091",
+    "c:e31a820c652ee62e184ccec65e963eb9",
+    "g:https://status.gohighlevel.com/incident/1165641#18d597beb1241e4a37e54ef1e9adaf49c9b817d424d18e20ea06fccdddecd263",
+    "c:e4db620fa0987ffeea5e8753f0cb7485",
+    "g:https://status.gohighlevel.com/incident/1165641#98a4c9e847f36f16d7474f5cf5e6c14507b970a70cafe964b91abd4b43610cb7",
+    "c:8edd763d815a6ecd8e605bd97dc3a61e",
+    "g:https://status.gohighlevel.com/incident/1165651#7a2f92c894f41a3d6244a52e7b8f3d676cd80edb402109b1dafdff8b24ab309f",
+    "c:44025b154405f07cae5fa7e3438ac4ea",
+    "g:https://status.gohighlevel.com/incident/1165651#7e5b24d5044d57538462ce08ca2f6db10b19e65bed3193360d987316b9a172f1",
+    "c:31593a5a267a4a4156fd3421493d2b95",
+    "g:https://status.gohighlevel.com/incident/1165653#382891d97bb7f4e2f9605bc028eb911f37ca61d9dbe7f36019736c92b5f16af5",
+    "c:9573b50b62115171e4fa8c57c6b272e3"
   ],
   "version": 1
 }
