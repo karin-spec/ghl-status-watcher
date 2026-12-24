@@ -203,7 +203,8 @@
       "the issue is resolved and all services are operating normally thanks for your patience"
     ],
     "1165653": [
-      "we are aware of an issue affecting that customers are unable to upload media or publish new versions of their sites existing published sites remained available"
+      "we are aware of an issue affecting that customers are unable to upload media or publish new versions of their sites existing published sites remained available",
+      "the issue is resolved and all services are operating normally thanks for your patience"
     ],
     "901732": [
       "we have resolved the issue",
@@ -1341,7 +1342,9 @@
     "g:https://status.gohighlevel.com/incident/1165651#7e5b24d5044d57538462ce08ca2f6db10b19e65bed3193360d987316b9a172f1",
     "c:31593a5a267a4a4156fd3421493d2b95",
     "g:https://status.gohighlevel.com/incident/1165653#382891d97bb7f4e2f9605bc028eb911f37ca61d9dbe7f36019736c92b5f16af5",
-    "c:9573b50b62115171e4fa8c57c6b272e3"
+    "c:9573b50b62115171e4fa8c57c6b272e3",
+    "g:https://status.gohighlevel.com/incident/1165653#0d79e43a2256fe18cc4c87d4a1da98b8101a1cffd47f130b7da50e99058b8d1e",
+    "c:49397017f4a23aeeb4359aebd437708c"
   ],
   "version": 1
 }
