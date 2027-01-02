@@ -206,6 +206,9 @@
       "we are aware of an issue affecting that customers are unable to upload media or publish new versions of their sites existing published sites remained available",
       "the issue is resolved and all services are operating normally thanks for your patience"
     ],
+    "1172366": [
+      "resolved between 08 25 and 08 27 utc some users experienced login failures and errors while using the app due to a brief automatic restart of a subset of our services all services are now operating normally if you saw an error during this window refreshing the page or signing in again will resolve it"
+    ],
     "901732": [
       "we have resolved the issue",
       "we are currently investigating an issue where some users are unable to load the conversations tab within the crm multiple reports have been received and our engineering team has been notified and is actively investigating the root cause we will provide updates as soon as more information becomes available",
@@ -1344,7 +1347,9 @@
     "g:https://status.gohighlevel.com/incident/1165653#382891d97bb7f4e2f9605bc028eb911f37ca61d9dbe7f36019736c92b5f16af5",
     "c:9573b50b62115171e4fa8c57c6b272e3",
     "g:https://status.gohighlevel.com/incident/1165653#0d79e43a2256fe18cc4c87d4a1da98b8101a1cffd47f130b7da50e99058b8d1e",
-    "c:49397017f4a23aeeb4359aebd437708c"
+    "c:49397017f4a23aeeb4359aebd437708c",
+    "g:https://status.gohighlevel.com/incident/1172366#d8062ea60bd9494aa943d4ad4aac0611d6781b5ad006d22ba68c296308a36b77",
+    "c:ad2a3cbcfccbf6d51e27ae7a2b200680"
   ],
   "version": 1
 }
